@@ -23,4 +23,5 @@ urlpatterns = [
     path('Table/',Table,name='Table'),
     path('StudentLogin/',StudentLogin,name='StudentLogin'),
     path('Website/',Website,name='Website'),
+    path('Flipcart/',Flipcart,name='Flipcart')
 ]

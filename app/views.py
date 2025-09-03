@@ -7,3 +7,5 @@ def StudentLogin(request):
     return render(request,'StudentLogin.html')
 def Website(request):
     return render(request,'Website.html')
+def Flipcart(request):
+    return render(request,'Flipcart.html')
